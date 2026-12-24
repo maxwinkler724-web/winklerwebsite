@@ -35,6 +35,8 @@ window.TSB = {
     "complete-technician-library": "",
     "controls-bas-field-guide": "",
     "boiler-steam-basics-field-guide": "",
+    "electrical-troubleshooting-field-guide": "",
+    "furnace-heatpump-no-heat-guide": "",
     "refrigerant-leak-log": "",
     "facilities-onboarding-bundle": "",
     "sticker-sheet-a": "",
